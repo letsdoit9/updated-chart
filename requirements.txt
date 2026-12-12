@@ -1,7 +1,0 @@
-streamlit>=1.38
-pandas>=2.0
-numpy
-yfinance
-aiohttp
-websockets>=12
-protobuf>=4.21
